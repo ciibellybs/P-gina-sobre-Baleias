@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+   <head>
+       <meta charset="UTF-8">
+       <title>Minha Página Sobre Baleias </title>
+   </head>
+   <body>
+    <h1 Baleias style="color: rgb(33, 199, 191); font-size: 30px;">Baleias</h1>
+    <p style="color: rgb(33, 120, 219); font-size: 16px;">Tipos de Baleias</p>
+       <h1>Tipos de Baleias</h1>
+       <p>Espécies </p>
+       <ul>
+           <li>Baleias jubarte </li>
+           <li>Baleias azuis </li>
+           <li>Baleias-francas</li>
+        
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgQASxlym2f5FH4gkX4v3gMt_qNWJ_js0MIw&s" alt="Descrição da imagem">
+       </ul>
+       
+       <a href="https://www.ifaw.org/journal/types-of-whales">Acesse para saber mais sobre Baleias</a>
+
+
+   </body>
+</html>
